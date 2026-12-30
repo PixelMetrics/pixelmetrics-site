@@ -38,8 +38,8 @@ npx astro check   # type check
   renders with a dashed outline on the page. Replace each with real copy and metrics.
 - **Images**: the card and case-study image slots show a field where the image goes. Each slot is
   marked "Image placeholder".
-- **Booking**: CTAs open `mailto:hello@pixelmetrics.co` (`src/data/site.ts`). Swap `BOOK_URL` for a
+- **Booking**: CTAs open `mailto:hello@pixelmetrics.dev` (`src/data/site.ts`). Swap `BOOK_URL` for a
   booking link when you have one.
 - **Fonts**: Newsreader and Hanken Grotesk from Google Fonts stand in for licensed type.
-- `site` in `astro.config.mjs` is set to `https://pixelmetrics.co`.
+- `site` in `astro.config.mjs` is set to `https://www.pixelmetrics.dev`.
 - No em dashes in the copy.
